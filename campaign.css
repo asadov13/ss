@@ -1,0 +1,51 @@
+/* Campaign imagery and the supplied animated wordmark. */
+header#top{background:#fff;color:#17394a;border-bottom:1px solid #e1e8ec;padding-block:8px;min-height:80px}
+header .brand-motion{display:block;flex:none;width:156px;height:61px;position:relative;view-transition-name:none}
+header .brand-motion:after{content:none!important}
+.brand-video{display:block;width:100%;height:100%;object-fit:contain;mix-blend-mode:multiply}
+header nav a{color:#254454}
+header nav a:hover,header nav a[aria-current=page]{color:#086991}
+header nav a[aria-current=page]:after{background:#086991}
+header .menu{color:#254454;background:#f4f8fa;border-color:#cbd9df}
+.campaign-hero{position:relative;isolation:isolate;overflow:hidden;min-height:clamp(440px,40vw,640px);display:grid;grid-template-columns:56% 44%;align-items:center;background:#eff7fb;color:#122f43}
+.campaign-image{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;object-position:left center;z-index:-2}
+.campaign-hero:after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,transparent 38%,rgba(238,246,250,.12) 50%,rgba(239,247,251,.91) 76%,rgba(239,247,251,.96))}
+.campaign-copy{grid-column:2;padding:56px clamp(24px,5vw,90px) 56px 12px}
+.campaign-copy h1{font-family:inherit;font-size:clamp(42px,4.7vw,76px);font-weight:620;line-height:1.07;letter-spacing:-.035em;max-width:10ch;text-wrap:balance}
+.campaign-copy h1 span{color:#086991;display:block}
+.campaign-actions{display:flex;align-items:center;gap:18px 26px;flex-wrap:wrap;margin-top:32px;font-size:1rem;font-weight:600}
+.campaign-primary{display:inline-flex;align-items:center;gap:22px;min-height:48px;padding:12px 22px;background:#075d82;color:#fff;border-radius:6px;transition:background .2s}
+.campaign-primary:hover{background:#064969}
+.campaign-primary svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+.campaign-secondary{text-decoration:underline;text-underline-offset:6px;text-decoration-thickness:1px;padding-block:12px}
+.campaign-secondary:hover{color:#086991}
+@media(max-width:1000px) and (min-width:801px){header#top{padding-inline:24px}header nav{gap:16px}header nav a{font-size:.84rem}header .brand-motion{width:132px;height:52px}}
+@media(max-width:800px){header#top{min-height:72px}header .brand-motion{width:138px;height:54px}header nav{background:#fff;border-color:#e1e8ec;padding-block:16px 24px}header nav a{padding-block:8px}.campaign-hero{min-height:480px;grid-template-columns:52% 48%}.campaign-copy{padding-right:24px}.campaign-copy h1{font-size:46px}.campaign-actions{gap:12px;margin-top:24px}.campaign-primary{padding-inline:16px;gap:12px}}
+@media(max-width:600px){.campaign-hero{display:flex;flex-direction:column;min-height:0;background:#edf5f9}.campaign-hero:after{display:none}.campaign-copy{order:-1;width:100%;padding:32px 24px 26px}.campaign-copy h1{font-size:clamp(40px,10vw,57px);max-width:14ch}.campaign-copy h1 span{display:block}.campaign-image{position:relative;inset:auto;width:100%;height:auto;aspect-ratio:1672/941;object-fit:contain;z-index:0}.campaign-actions{margin-top:23px;gap:12px 22px;font-size:.94rem}}
+/* Content-sized sections: avoid empty viewport-height blocks above the footer. */
+body{min-height:0}
+main{flex:0 0 auto;min-width:0;width:100%}
+.section{padding-block:clamp(32px,4vw,64px)}
+.page-pasiyentler .section,.page-ekspertler .section,.page-tibb-iscileri .pro-intro,.page-bki .bmi-studio{min-height:0}
+.patient,.pro-intro,.experts{column-gap:clamp(28px,4.5vw,64px);align-items:start}
+.pro-intro{align-items:center}
+.section .rule{margin-bottom:16px}
+.section .note{margin-top:14px}
+.audience-links{width:100%;padding-block:clamp(20px,2.2vw,32px)}
+.bmi-studio{padding-block:clamp(32px,4vw,56px);gap:clamp(28px,4.5vw,64px)}
+.bmi-story>p{margin-top:16px}
+.bmi-console{padding:clamp(24px,2.5vw,36px)}
+.bmi-console legend{margin-bottom:20px}
+.page-product .edition{width:100%;padding-block:clamp(28px,3vw,48px)}
+.study-head{margin-bottom:24px}
+@media(max-width:760px){.patient,.pro-intro,.experts,.bmi-studio{row-gap:24px}.section{padding-block:32px}.site-footer .footer-main{align-items:start}.footer-contact{align-self:start}}
+@media(max-width:480px){.footer-wrap{padding-block:24px 18px}.footer-main{gap:20px}.footer-base{margin-top:20px;padding-top:14px}.footer-contact{padding:18px 20px}.footer-identity{padding:0}}
+/* Panoramic scene fills the hero continuously; the original remains intact on mobile. */
+header .brand-motion .brand-vector{display:block;width:100%;height:100%;object-fit:contain;clip-path:none;animation:none}
+.campaign-hero{min-height:0;aspect-ratio:3/1;grid-template-columns:57% 43%}
+.campaign-visual{position:absolute;inset:0;z-index:-2;display:block}
+.campaign-image{position:static;width:100%;height:100%;object-fit:contain;object-position:center}
+.campaign-hero:after{background:linear-gradient(90deg,transparent 43%,rgba(239,247,251,.3) 59%,rgba(239,247,251,.82) 83%,rgba(239,247,251,.9))}
+.campaign-copy{padding:28px clamp(24px,5vw,90px) 28px 16px}
+.campaign-copy h1{font-size:clamp(40px,4vw,72px);max-width:12ch}
+@media(max-width:900px){.campaign-hero{display:flex;flex-direction:column;aspect-ratio:auto;min-height:0;background:#edf5f9}.campaign-hero:after{display:none}.campaign-copy{order:-1;width:100%;padding:28px var(--gutter) 24px}.campaign-copy h1{font-size:clamp(40px,7vw,58px);max-width:18ch}.campaign-visual{position:relative;inset:auto;width:100%;z-index:0}.campaign-image{display:block;width:100%;height:auto;aspect-ratio:1672/941;object-fit:contain}.campaign-actions{margin-top:22px}}
