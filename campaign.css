@@ -114,3 +114,9 @@ header .brand-vector .d15{animation-name:logo-dose-fifteen}
  .console-actions{gap:18px;margin-top:20px}
 }
 @media(prefers-reduced-motion:reduce){header .brand-vector *{animation:none!important;opacity:1;transform:none}}
+/* Give the calculator link a clear, touch-friendly button shape. */
+.campaign-secondary{display:inline-flex;align-items:center;justify-content:center;gap:9px;min-height:48px;padding:11px 18px;border:2px solid #086991;border-radius:6px;background:#fff;color:#075d82;font-weight:700;line-height:1.25;text-decoration:none;transition:background .18s,color .18s}
+.campaign-secondary svg{width:19px;height:21px;flex:none;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+.campaign-secondary:hover{background:#dfeff7;color:#064969}
+.campaign-secondary:focus-visible{outline:3px solid #075d82;outline-offset:4px}
+@media(max-width:540px){.campaign-actions{gap:10px 12px}.campaign-secondary{min-height:46px;padding:10px 12px;gap:7px;font-size:14px}.campaign-primary{min-height:46px}}
