@@ -1,0 +1,57 @@
+/* Shared interface palette. Product artwork and dose-identification colors stay original. */
+:root{--ink:#16394b;--muted:#526c7a;--teal:#075d82;--paper:#f0f6f9;--line:#cfdee5;--surface:#fff;--accent:#086991;--accent-hover:#064969;--night:#12374b}
+body,.page-index,.page-product{background:var(--surface);color:var(--ink)}
+::selection{background:#cce6f3;color:#12374b}
+a:focus-visible,button:focus-visible,input:focus-visible,summary:focus-visible{outline-color:var(--accent)}
+input{caret-color:var(--accent)}
+.primary,.jump-bki{background:var(--teal);color:#fff}
+.primary:hover,.jump-bki:hover{background:var(--accent-hover)}
+.outline{color:var(--teal);border-color:#9bbdce;background:#fff}
+.outline:hover{background:#eaf4f9}
+.rule{background:var(--accent)}
+.note,.experts-list p{color:var(--muted)}
+.topics li,.pro-topics li,.experts-list article{border-color:var(--line)}
+.experts-list small{color:var(--accent)}
+.page-pasiyentler .section,.page-ekspertler .section,.page-tibb-iscileri .pro-intro{background:var(--paper)}
+.audience-links{background:var(--surface)}
+.audience-links a{border-color:var(--line)}
+.audience-links a strong{color:var(--ink)}
+.audience-links a span{color:var(--muted)}
+.edition h1,.edition h1 span{color:var(--ink)}
+.edition-name,.gallery-toolbar p,.pack-substance,.product-back{color:var(--muted)}
+.edition-name span{color:#7893a2}
+.view-switch{border-color:var(--line);background:var(--paper)}
+.view-switch button{color:var(--muted)}
+.view-switch button[aria-pressed=true]{color:var(--teal);background:#fff;box-shadow:0 1px 4px #12374b1a}
+.dose-panel,.panel-10,.panel-15{--tone:#267da3;--light:#edf5f9;--deep:#dcebf3;--ink:#16394b;background:linear-gradient(140deg,var(--light),var(--deep));color:var(--ink)}
+.dose-panel:before{display:none}
+.dose-panel:after{background:#7b9fad;opacity:.14}
+.gallery-object img{filter:drop-shadow(5px 9px 6px #16394b24)}
+.studies{background:var(--paper)}
+.study-card{background:#fff;border-color:var(--line);color:var(--ink)}
+.studies details{border-color:var(--line)}
+.product-scroll,.product-pin{background:var(--night);color:#f3f8fc}
+.product-kicker,.substance,.scroll-hint{color:#c4dce8}
+.picks button{border-color:#8aafc2}
+.picks button[aria-pressed=true]{background:#eaf4f9;color:#12374b;border-color:#eaf4f9}
+.steps button{color:#c4dce8}
+.steps button[aria-pressed=true]{color:#fff;border-color:#8bc9e6}
+.orbit,.orbit:after{border-color:#7bacc066}
+.leaders path{stroke:#a9d8ee}
+.leaders circle{stroke:var(--accent)}
+.callout{background:#eaf4f9;color:#12374b}
+dialog{color:var(--ink)}
+dialog::backdrop{background:#102d40c9}
+.reader-image{background:#e2edf3}
+.reader-nav button{background:var(--paper);border-color:var(--line);color:var(--ink)}
+.site-footer{--foot-ink:#16394b;--foot-paper:#fff;--foot-muted:#526c7a;background:var(--foot-paper);color:var(--foot-ink);border-color:var(--line)}
+.footer-contact{background:#075d82;color:#fff}
+.footer-contact:after{display:none}
+.footer-contact .foot-label{color:#d5e9f3}
+.footer-contact strong,.footer-contact a{color:#fff}
+.footer-base{border-color:var(--line)}
+.site-footer .footer-notice{color:var(--muted)}
+.footer-return{color:var(--teal);border-color:#9bbdce}
+.footer-return:hover{border-color:var(--teal)}
+.site-footer a:focus-visible{outline-color:var(--accent)}
+.footer-contact a:focus-visible{outline-color:#fff}
