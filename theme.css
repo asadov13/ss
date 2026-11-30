@@ -55,3 +55,21 @@ dialog::backdrop{background:#102d40c9}
 .footer-return:hover{border-color:var(--teal)}
 .site-footer a:focus-visible{outline-color:var(--accent)}
 .footer-contact a:focus-visible{outline-color:#fff}
+/* Make the calculator a distinct destination within the shared blue palette. */
+.bmi-studio{background:#123e57;border:0;color:#fff;padding-block:clamp(36px,4.5vw,64px)}
+.bmi-studio .bmi-story :is(h1,h2){color:#fff;font-size:clamp(36px,4vw,64px);line-height:1.07}
+.bmi-studio .bmi-story :is(h1,h2) span{color:#86d6fa;display:block}
+.bmi-story>p{color:#e1eef5;font-size:1.06rem;line-height:1.65}
+.bmi-story .bmi-fine{color:#c1d8e5;font-size:.9rem}
+.bmi-console{background:#fff;border:0;border-radius:16px;padding:clamp(24px,3vw,40px);box-shadow:0 16px 36px -18px #031a2b80}
+.bmi-console legend{font-size:clamp(24px,2.3vw,32px);color:#123e57;margin-bottom:24px}
+.measure-fields label{color:#234e66;font-weight:600}
+.measure-field{background:#edf6fb;border-color:#a8c9db;padding:13px 14px}
+.measure-field input{font-size:38px;color:#123e57}
+.measure-field input::placeholder{color:#607e90}
+.console-actions{gap:20px;align-items:center}
+.console-actions button:first-child{flex:1;background:#0876a3;min-height:52px;font-size:1.05rem;border-radius:8px}
+.console-actions button:first-child:hover{background:#055a80}
+.console-actions button:last-child{color:#34586b}
+.bmi-ticket{background:#e2f3fc;color:#123e57}
+@media(max-width:540px){.bmi-studio{padding:34px 20px;gap:24px}.bmi-studio .bmi-story :is(h1,h2){font-size:36px}.bmi-story>p{font-size:1rem}.bmi-console{padding:24px 18px}.measure-field{padding:12px 10px}.measure-field input{font-size:32px}.console-actions{gap:16px}.console-actions button:first-child{font-size:1rem;padding-inline:14px}}
