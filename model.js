@@ -10,7 +10,7 @@ function showProfessional(open) {
 entry.addEventListener("click", () => {
   const open = professional.hidden;
   showProfessional(open);
-  if (open) one("#products").scrollIntoView({behavior: reduced.matches ? "instant" : "smooth"});
+  if (open) one("#topics-pro").scrollIntoView({behavior: reduced.matches ? "instant" : "smooth"});
 });
 
 const steps = all("[data-step]");
@@ -65,29 +65,3 @@ all("[data-dose]").forEach(button => button.addEventListener("click", () => {
   all("[data-dose]").forEach(item => item.setAttribute("aria-pressed", String(item === button)));
   scheduleFrame();
 }));
-
-const reader = one("#reader");
-let page = 1;
-const titles = ["Üz qabığı","SURPASS-2","SURMOUNT-5","Yekun və istinadlar"];
-function showPage(value) {
-  page = Math.max(1,Math.min(4,value));
-  one("#brochure-page").src = "assets/brochure-" + page + ".webp";
-  one("#brochure-page").alt = "Broşür, " + page + "-ci səhifə. " + titles[page-1];
-  one("#page-num").textContent = page + " / 4 · " + titles[page-1];
-  one("#prev").disabled = page === 1; one("#next").disabled = page === 4;
-  one(".reader-image").classList.remove("zoom"); one("#zoom").textContent = "Böyüt";
-  one(".reader-image").scrollTo(0,0);
-}
-all("[data-page]").forEach(button => button.addEventListener("click", () => {
-  showPage(Number(button.dataset.page)); reader.showModal();
-}));
-one("#prev").addEventListener("click", () => showPage(page-1));
-one("#next").addEventListener("click", () => showPage(page+1));
-one("#zoom").addEventListener("click", () => {
-  one("#zoom").textContent = one(".reader-image").classList.toggle("zoom") ? "Kiçilt" : "Böyüt";
-});
-one("#close-reader").addEventListener("click", () => reader.close());
-reader.addEventListener("keydown", event => {
-  if(event.key === "ArrowLeft") showPage(page-1);
-  if(event.key === "ArrowRight") showPage(page+1);
-});

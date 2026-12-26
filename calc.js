@@ -48,3 +48,36 @@ form.addEventListener("submit",event=>{
   document.querySelector("#personal-reply").textContent=formatNumber(height,3)+" sm boy və "+formatNumber(weight,3)+" kq çəki üçün hesablanan indeksiniz "+range+" olan BKİ qrupuna düşür.";
   ticket.hidden=false;
 });
+
+const waistForm = document.querySelector('#waist-form');
+const waistInput = waistForm.querySelector('#waist');
+const waistResult = waistForm.querySelector('output');
+const choices = document.querySelectorAll('.risk-choice button');
+choices.forEach(button => button.addEventListener('click', () => {
+  const isWaist = button.getAttribute('aria-controls') === waistForm.id;
+  choices.forEach(item => item.setAttribute('aria-pressed', String(item === button)));
+  form.hidden = document.querySelector('#bmi-help').hidden = isWaist;
+  waistForm.hidden = document.querySelector('#waist-help').hidden = !isWaist;
+}));
+function clearWaist() {
+  waistResult.hidden = true;
+  waistResult.value = '';
+  waistInput.setCustomValidity('');
+}
+waistForm.addEventListener('input', clearWaist);
+waistForm.addEventListener('reset', clearWaist);
+waistForm.addEventListener('submit', event => {
+  event.preventDefault();
+  const raw = waistInput.value.trim().replace(',', '.');
+  const value = Number(raw);
+  if (!/^\d+(\.\d+)?$/.test(raw) || !Number.isFinite(value) || value <= 0) {
+    waistInput.setCustomValidity('Bel çevrənizi müsbət ədədlə daxil edin.');
+    waistInput.reportValidity();
+    return;
+  }
+  const [min, risk, high] = waistForm.querySelector('#sex').value === 'f' ? [60,80,88] : [70,94,102];
+  const level = value < min ? 'Cədvəlin ölçü aralığından aşağıdır' :
+    value < risk ? 'Normal' : value < high ? 'Risk' : 'Yüksək risk';
+  waistResult.hidden = false;
+  waistResult.value = value.toLocaleString('az-AZ') + ' sm · ' + level;
+});

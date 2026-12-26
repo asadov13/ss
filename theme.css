@@ -73,3 +73,34 @@ dialog::backdrop{background:#102d40c9}
 .console-actions button:last-child{color:#34586b}
 .bmi-ticket{background:#e2f3fc;color:#123e57}
 @media(max-width:540px){.bmi-studio{padding:34px 20px;gap:24px}.bmi-studio .bmi-story :is(h1,h2){font-size:36px}.bmi-story>p{font-size:1rem}.bmi-console{padding:24px 18px}.measure-field{padding:12px 10px}.measure-field input{font-size:32px}.console-actions{gap:16px}.console-actions button:first-child{font-size:1rem;padding-inline:14px}}
+/* Patient and professional reading views */
+.info-page{display:grid;grid-template-columns:1fr 2fr;gap:5vw;padding:clamp(38px,6vw,96px) var(--page-pad);background:#f0f6f9;color:#16394b;scroll-margin-top:100px}
+.info-page :is(h1,h2){font-size:clamp(36px,4.2vw,70px);line-height:1.06;letter-spacing:-.04em;overflow-wrap:anywhere}
+.info-list{min-width:0;max-width:850px}
+.info-list details{border-bottom:1px solid #cadce5}
+.info-list summary{display:flex;align-items:center;justify-content:space-between;gap:15px;padding:20px 0;font-size:clamp(18px,1.5vw,24px);line-height:1.32;list-style:none}
+.info-list summary::-webkit-details-marker{display:none}
+.info-list summary:after{content:'+';color:#08688f;font-size:24px}
+.info-list details[open]>summary:after{content:'−'}
+.info-list details[open]>summary,.info-list summary:hover{color:#075d82}
+.info-list details>div{padding:0 0 18px}
+.info-list details details{background:white;padding:0 18px;margin:6px 0;border-radius:10px}
+.info-list details details summary,.info-list h3{font-size:18px;line-height:1.4}
+.info-list p{margin:10px 0;font-size:17px;line-height:1.6;color:#34586b}
+.info-list>p{margin-top:22px;font-size:15px}
+.info-list article{padding-top:18px;border-top:1px solid #cadce5}
+.info-list img{display:block;width:min(100%,360px);margin:0 auto 20px}
+.info-list a,#waist-help a{text-decoration:underline;text-underline-offset:4px}
+.info-list a{color:#075d82}
+.bmi-studio [hidden]{display:none!important}
+.risk-choice{display:flex;flex-wrap:wrap;gap:8px;margin:22px 0}
+.risk-choice button{padding:13px 15px;color:white;border:1px solid #9fd4eb;border-radius:9px;font:inherit;font-weight:600;cursor:pointer;background:transparent}
+.risk-choice button[aria-pressed=true]{background:#fff;color:#075d82}
+.risk-choice button:hover{box-shadow:0 0 0 2px #87d7ff}
+#waist-form select{display:block;width:100%;margin-top:8px;padding:17px 9px;font:inherit;font-size:20px;color:#123e57;border:1px solid #a8c9db;background:#edf6fb;border-radius:10px}
+#waist-form output{display:block;font-weight:600;font-size:20px}
+#waist-form .console-actions{margin-top:22px}
+.campaign-actions{flex-wrap:wrap}
+.campaign-actions .campaign-secondary{white-space:normal;min-width:0;height:auto;min-height:48px}
+@media(max-width:900px){.info-page{grid-template-columns:1fr;gap:24px}.info-list p{font-size:16px}}
+@media(max-width:540px){.risk-choice{display:grid;grid-template-columns:1fr 1fr}.risk-choice button{padding:10px 6px;font-size:15px}.campaign-hero .campaign-actions{display:flex;flex-wrap:wrap}.campaign-actions .campaign-secondary{padding:12px}}
